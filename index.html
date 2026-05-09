@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		  <script src="https://cdn.jsdelivr.net/npm/ovenplayer/dist/ovenplayer.js"></script>
+	</head>
+	<body>
+		  <div id="player"></div>
+
+<script>
+OvenPlayer.create("player", {
+  autoStart: true,
+  sources: [{
+    type: "webrtc",
+    file: "wss://rorona.duckdns.org:3333/mpv/stream"
+  }]
+});
+</script>
+	</body>
+</html>
